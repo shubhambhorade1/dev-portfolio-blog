@@ -74,6 +74,6 @@ Captures are included in `screenshots/`: `build-output.png`, `home.png`, `projec
 
 - **Project title:** Mira Chen — Developer Portfolio & Blog
 - **Description:** A server first Next.js portfolio and blog with typed, validated local content, prerendered detail routes, URL based search, and a persisted theme toggle.
-- **GitHub repository:** add the public repository URL after publishing.
+- **GitHub repository:** [dev-portfolio-blog](https://github.com/shubhambhorade1/dev-portfolio-blog)
 - **Live demo:** optional; deploy with Vercel or another Next.js host.
 - **Demo video:** optional.
