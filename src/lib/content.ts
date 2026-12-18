@@ -20,6 +20,7 @@ export const projectSchema = z.object({
   summary: z.string().min(1),
   description: z.string().min(1),
   stack: z.array(z.string().min(1)),
+  repository: z.url(),
   color: z.enum(["sage", "peach", "lilac"]),
   number: z.string().min(1),
 });

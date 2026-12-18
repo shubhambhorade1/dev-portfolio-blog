@@ -6,8 +6,8 @@ const geist = Geist({ subsets: ["latin"], variable: "--font-geist" });
 const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono" });
 
 export const metadata: Metadata = {
-  title: { default: "Mira Chen — Designer & Developer", template: "%s · Mira Chen" },
-  description: "Selected work, notes, and experiments by Mira Chen, an independent designer and developer.",
+  title: { default: "Shubham Bhorade — Frontend Developer", template: "%s · Shubham Bhorade" },
+  description: "Shubham Bhorade's developer portfolio, projects, and notes.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

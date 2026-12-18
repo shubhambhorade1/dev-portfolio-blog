@@ -6,13 +6,13 @@ import { useEffect, useSyncExternalStore } from "react";
 
 function subscribeTheme(callback: () => void) {
   window.addEventListener("storage", callback);
-  window.addEventListener("mira-theme-change", callback);
+  window.addEventListener("portfolio-theme-change", callback);
   return () => {
     window.removeEventListener("storage", callback);
-    window.removeEventListener("mira-theme-change", callback);
+    window.removeEventListener("portfolio-theme-change", callback);
   };
 }
-function getThemeSnapshot() { return window.localStorage.getItem("mira-theme") === "dark"; }
+function getThemeSnapshot() { return window.localStorage.getItem("portfolio-theme") === "dark"; }
 function getServerThemeSnapshot() { return false; }
 
 export function NavLink({ href, section, children }: { href: string; section: string; children: React.ReactNode }) {
@@ -28,8 +28,8 @@ export function ThemeToggle() {
   }, [dark]);
   function toggleTheme() {
     const next = !dark;
-    window.localStorage.setItem("mira-theme", next ? "dark" : "light");
-    window.dispatchEvent(new Event("mira-theme-change"));
+    window.localStorage.setItem("portfolio-theme", next ? "dark" : "light");
+    window.dispatchEvent(new Event("portfolio-theme-change"));
   }
   return <button className="theme-toggle" type="button" onClick={toggleTheme} aria-label={`Switch to ${dark ? "light" : "dark"} theme`} title="Toggle theme"><span aria-hidden="true">{dark ? "☼" : "☾"}</span></button>;
 }

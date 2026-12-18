@@ -1,6 +1,8 @@
-# Mira Chen — Developer Portfolio & Blog
+# Shubham Bhorade — Developer Portfolio & Blog
 
 A server first portfolio and journal built with the Next.js App Router. Content is authored in typed TypeScript modules, validated with Zod, and rendered without a database.
+
+The portfolio features Shubham Bhorade, a BCA student and frontend developer in Pune. The featured projects link to his GitHub repositories. The blog entries are example notes prepared for this portfolio and can be edited in `src/content/posts.ts`.
 
 ## Routes
 
@@ -51,7 +53,7 @@ Vitest covers slug lookup, case insensitive search, and valid/invalid Zod conten
 
 ## Manual checklist
 
-- [x] Load `/blog?q=design` directly; confirm the URL search filters posts.
+- [x] Load `/blog?q=JavaScript` directly; confirm the URL search filters posts.
 - [x] Inspect `pnpm build` output for static project and blog detail routes.
 - [ ] Toggle the theme, navigate between Work and Writing, and confirm the theme remains selected.
 - [ ] Open `/projects/not-a-project` and `/blog/not-a-post`; confirm the custom 404 appears.
@@ -60,7 +62,7 @@ Vitest covers slug lookup, case insensitive search, and valid/invalid Zod conten
 
 ## Screenshots
 
-Captures are included in `screenshots/`: `build-output.png`, `home.png`, `project.png`, and `blog-search.png`. The blog capture was taken from the direct `?q=design` URL.
+Captures are included in `screenshots/`: `build-output.png`, `home.png`, `project.png`, and `blog-search.png`. The blog capture was taken from the direct `?q=JavaScript` URL.
 
 ![Build output](./screenshots/build-output.png)
 
@@ -72,7 +74,7 @@ Captures are included in `screenshots/`: `build-output.png`, `home.png`, `projec
 
 ## Submission details
 
-- **Project title:** Mira Chen — Developer Portfolio & Blog
+- **Project title:** Shubham Bhorade — Developer Portfolio & Blog
 - **Description:** A server first Next.js portfolio and blog with typed, validated local content, prerendered detail routes, URL based search, and a persisted theme toggle.
 - **GitHub repository:** [dev-portfolio-blog](https://github.com/shubhambhorade1/dev-portfolio-blog)
 - **Live demo:** optional; deploy with Vercel or another Next.js host.
