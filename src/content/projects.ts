@@ -1,0 +1,32 @@
+export const projects = [
+  {
+    slug: "fieldnotes",
+    name: "Fieldnotes",
+    category: "PRODUCT DESIGN · 2025",
+    summary: "A quieter way to collect the little things worth remembering.",
+    description: "Fieldnotes is a personal knowledge space designed around the small observations that tend to disappear between meetings. I led the product from early sketches through a responsive prototype, with an emphasis on calm visual hierarchy and a frictionless capture flow.",
+    stack: ["Next.js", "TypeScript", "Design systems"],
+    color: "sage",
+    number: "01",
+  },
+  {
+    slug: "common-ground",
+    name: "Common Ground",
+    category: "WEB EXPERIENCE · 2024",
+    summary: "Making neighborhood gardens easier to find, join, and grow.",
+    description: "A friendly directory connecting city residents with nearby community gardens. The experience pairs a simple map with clear details about accessibility, volunteer hours, and what each space needs most.",
+    stack: ["React", "Mapping", "Accessibility"],
+    color: "peach",
+    number: "02",
+  },
+  {
+    slug: "open-interval",
+    name: "Open Interval",
+    category: "CREATIVE TOOL · 2024",
+    summary: "A tiny browser instrument for making room to think.",
+    description: "Open Interval turns a few parameters into soft, looping ambient textures. It started as a weekend experiment in Web Audio and became a small lesson in progressive disclosure and delightful constraints.",
+    stack: ["Web Audio", "JavaScript", "Interaction"],
+    color: "lilac",
+    number: "03",
+  },
+] as const;

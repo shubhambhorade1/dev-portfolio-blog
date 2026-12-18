@@ -77,4 +77,3 @@ Captures are included in `screenshots/`: `build-output.png`, `home.png`, `projec
 - **GitHub repository:** add the public repository URL after publishing.
 - **Live demo:** optional; deploy with Vercel or another Next.js host.
 - **Demo video:** optional.
-
